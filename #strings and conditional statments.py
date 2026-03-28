@@ -74,7 +74,7 @@ if(age>=18):
      else:
           print("can drive") 
 else:
-     print("cannot drive")
+     print("cannot drive") 
           
 #Q3  WRITE A PROGRAME TO FIND IF A NNUMBER ENTERD BY YOU IS ODD OR EVEN
 num=int(input("enter your number"))
@@ -96,3 +96,12 @@ elif (b>a)  and (b>c) :
 elif (c>a) and (c>b):
      num=c
 print (num)  
+#WAP to  check if a number is multiple of 7 
+a=int(input("Enter your number:"))
+b=7
+rxe=a%b
+if rxe==0:
+     print("yes it is a multiple of Senven")
+else:
+     print("no it is not a multiple of seven ")     
+     
